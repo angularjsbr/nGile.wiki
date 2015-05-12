@@ -3,6 +3,7 @@ Uma app para gerenciamento de projetos utilizando AngularJS -> Comunidade Angula
 Envolvidos:
 - Leidson Dias <https://github.com/leidsondias>
 - Igor de Paula <https://github.com/IgorDePaula>
+- Douglas Lira <https://github.com/douglaslira>
 
 **Objetivo:** Criar uma app com fins didáticos para quem está começando com AngularJS ter um exemplo real para se basear e aprender. Além disso tem como objetivo também unir a comunidade e fazer com que todos interajam.
 
