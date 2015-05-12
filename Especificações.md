@@ -57,9 +57,10 @@ Equipe
 Dashboard
 -----------
 - Status geral dos projetos
-- Status geral de um projeto específico
+- Status do projeto
 
 Observações
 =====
 - Um usuário só pode visualizar um ticket do projeto caso ele tenha permissão para o projeto ou esteja em uma equipe que tenha.
+- No dashboard usar gráficos para análise sintética.
 
