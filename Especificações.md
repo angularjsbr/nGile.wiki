@@ -1,5 +1,5 @@
 # nAgile
-Uma app para gerenciamento de projetos utilizando AngularJS -> Comunidade AngularJSbr <https://github.com/angularjsbr> 
+Uma app para gerenciamento de projetos utilizando AngularJS -> Comunidade AngularJSbr <https://github.com/angularjsbr>.
 Envolvidos:
 - Leidson Dias <https://github.com/leidsondias>
 - Igor de Paula <https://github.com/IgorDePaula>
