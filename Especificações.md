@@ -53,6 +53,11 @@ Equipe
 - Projeto → Uma equipe possui um/vários projeto(s)
 
 
+Dashboard
+-----------
+- Status geral dos projetos
+- Status geral de um projeto específico
+
 Observações
 =====
 - Um usuário só pode visualizar um ticket do projeto caso ele tenha permissão para o projeto ou esteja em uma equipe que tenha.
